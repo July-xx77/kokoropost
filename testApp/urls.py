@@ -11,4 +11,5 @@ urlpatterns = [
     path('accounts/', include('django.contrib.auth.urls')), 
     path('signup/', views.SignUpView.as_view(), name='signup'),
     path('api/posts/', PostListAPIView.as_view()), 
+    path('logout/', views.custom_logout, name='logout'),
 ]
